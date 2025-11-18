@@ -43,6 +43,6 @@ Este projeto é totalmente estático e pode ser visualizado diretamente no seu n
 
 ### Autor
 
-Desenvolvido por **[Seu Nome/Nome de Usuário]**
+Desenvolvido por Luiz Gustavo Silva dos Anjos
 
-[Link para seu Portfólio ou LinkedIn]
+LinkedIn: https://www.linkedin.com/in/luiz-gustavo-anjos-922563264/
